@@ -353,8 +353,6 @@ class MovingAverage:
 - **실제로 마주친 문제와 해결 과정** (섹션 10)
 - **자이트론 발급 수료증** ([`docs/certificate.pdf`](docs/certificate.pdf))
 
-코드 구현 상세나 학습 내용에 대한 추가 설명이 필요하신 경우, 면접 자리에서 직접 시연 및 설명드릴 수 있습니다.
-
 ---
 
 ## 📮 Contact
